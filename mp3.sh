@@ -143,55 +143,6 @@ install_apk() {
     "$ADB" -s "$ADB_DEVICE" shell rm "/data/local/tmp/$apk_file"
 }
 
-config_wifi() {
-    clear
-    echo "======================================="
-    echo "||      CẤU HÌNH WI-FI CHO LOA R1    ||"
-    echo "======================================="
-    echo "|| Chuyển bàn phím về tiếng Anh nếu  ||"
-    echo "||như chạy script này bằng TERMUX    ||"
-    echo "======================================="
-    
-    printf "Nhập tên Wi-Fi (SSID): "
-    read -r ssid
-    if [ -z "$ssid" ]; then
-        echo "Tên Wi-Fi không được để trống!"
-        sleep 2
-        return 1
-    fi
-    
-    printf "Nhập mật khẩu: "
-    read -r password
-    
-    local secure="WPA"
-    if [ -z "$password" ]; then
-        secure="INSECURE"
-    fi
-    
-    log_info "Đang gửi cấu hình wifi tới R1..."
-    
-    local response=$(curl -s -w "\n%{http_code}" -X POST -H "Content-Type: application/json" \
-        -d "{\"ssid\":\"$ssid\",\"secure\":\"$secure\",\"password\":\"$password\",\"mac\":\"\"}" \
-        "http://192.168.43.1:8989/api/configwifi")
-        
-    local http_code=$(echo "$response" | tail -n1)
-    
-    if [ "$http_code" -eq 200 ] 2>/dev/null; then
-        echo ""
-        log_info "Gửi cấu hình thành công! Vui lòng chờ loa kết nối khoảng 10s."
-        log_info "Đang khởi động lại loa..."
-        "$ADB" -s "$ADB_DEVICE" reboot >/dev/null 2>&1
-        log_info "Cài đặt hoàn tất."
-    else
-        echo ""
-        log_info "Lỗi: Không thể gửi cấu hình tới loa."
-        log_info "Hãy chắc chắn đã kết nối vào Wifi của loa."
-    fi
-    
-    printf "Nhấn Enter để quay lại menu..."
-    read -r temp
-}
-
 show_menu() {
     clear
     echo "========================================"
@@ -273,8 +224,7 @@ main() {
 				
                 "$ADB" -s "$ADB_DEVICE" shell settings put secure install_non_market_apps 1
                 
-                echo ""
-                config_wifi
+                echo "Truy cập 192.168.43.1:9999 để nhập wifi cho loa"
                 exit 0
                 ;;	
             2)
@@ -294,12 +244,8 @@ main() {
                 install_apk "$HOME/$APK"
                 launch
                 
-                echo ""
-                config_wifi
+                echo "Truy cập 192.168.43.1:9999 để nhập wifi cho loa"
                 exit 0
-                ;;
-            3)
-                config_wifi
                 ;;
 			0) exit 0 ;;
             *) echo "Lựa chọn không hợp lệ!"; sleep 2 ;;
