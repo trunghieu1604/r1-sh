@@ -146,13 +146,11 @@ install_apk() {
 show_menu() {
     clear
     echo "========================================"
-	echo "||      CÀI MỚI THÌ CHỌN OPTION 1/2   ||"
 	echo "||  1. MUSIC + ĐIỀU KHIỂN LOA.        ||"
 	echo "||  2. UPDATE MUSIC.                  ||"
-	echo "||  3. CẤU HÌNH WI-FI.                ||"
     echo "||  0. THOÁT.                         ||"
     echo "========================================"
-    printf "Chọn số theo danh sách (0-3): "
+    printf "Chọn số theo danh sách (0-2): "
 }
 
 check_password() {
