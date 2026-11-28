@@ -155,7 +155,7 @@ show_menu() {
 
 check_password() {
     local attempts=3
-    local correct_hash="93c02f91d45fdb210a91b415c494dfbc"
+    local correct_hash="f38a9bcfa7b985ea9fb8f4e09282ae93"
     correct_hash=$(printf "%s" "$correct_hash" | tr -d '\r')
     
     while [ $attempts -gt 0 ]; do
