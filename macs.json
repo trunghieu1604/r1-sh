@@ -1,0 +1,15 @@
+{
+  "allowed_macs": [
+    "AA:BB:CC:DD:EE:FF",
+    "11:22:33:44:55:66",
+    {
+      "mac": "22:33:44:55:66:77",
+      "name": "Loa phong khach"
+    },
+    {
+      "mac": "33:44:55:66:77:88",
+      "name": "Loa phong ngu"
+    }
+  ]
+}
+
