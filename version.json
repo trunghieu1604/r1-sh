@@ -1,8 +1,8 @@
 {
-  "version": "3.2.2",
-  "version_code": 322,
+  "version": "3.2.3",
+  "version_code": 323,
   "release_date": "2026-11-29",
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.2.2.apk",
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.2.3.apk",
   "sha256": "",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/r1-sh/refs/heads/main/macs.json"
