@@ -1,6 +1,6 @@
 # 💰 Thông báo biến động số dư với Apipay
 
-Hướng dẫn tích hợp thông báo biến động số dư ngân hàng trực tiếp trên loa Phicomm R1 thông qua [Apipay](https://apipay.vn/?ref=truongbber).
+Hướng dẫn tích hợp thông báo biến động số dư ngân hàng trực tiếp trên loa Phicomm R1 thông qua [Apipay](https://apipay.vn).
 
 ---
 
@@ -16,7 +16,7 @@ Apipay là dịch vụ thông báo biến động số dư tài khoản ngân h�
 
 ### 1️⃣ Truy cập Apipay
 
-1. Mở trình duyệt và vào trang chủ Apipay: **[https://apipay.vn/](https://apipay.vn/?ref=truongbber)**
+1. Mở trình duyệt và vào trang chủ Apipay: **[https://apipay.vn/]**
 
 ---
 
@@ -41,7 +41,8 @@ Apipay là dịch vụ thông báo biến động số dư tài khoản ngân h�
 
 Làm theo hướng dẫn như ảnh bên dưới:
 
-<img src="config_apipay.png" alt="Cấu hình Apipay" width="100%">
+<img width="1016" height="716" alt="config_apipay" src="https://github.com/user-attachments/assets/ef58296d-c8a9-4570-a92a-0aba5612d56f" />
+
 
 1. **Chọn giọng đọc** bất kỳ mà bạn thích
 2. Bấm **Tạo phiên**
