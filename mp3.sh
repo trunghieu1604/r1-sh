@@ -8,7 +8,7 @@ ADB="adb"
 BASE_URL="https://github.com/trunghieu1604/r1-sh/releases/download/src"
 PACKAGE_NAME="com.wifi.transfer.pro"
 
-MUSIC_APK="music-pro.apk"
+MUSIC_APK="music.apk"
 DLNA_APK="auto-dlna.apk"
 
 log_info() { echo "[TRUNGHIEU] $*"; }
