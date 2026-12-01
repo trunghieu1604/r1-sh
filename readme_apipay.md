@@ -16,7 +16,7 @@ Apipay là dịch vụ thông báo biến động số dư tài khoản ngân h�
 
 ### 1️⃣ Truy cập Apipay
 
-1. Mở trình duyệt và vào trang chủ Apipay: **[https://apipay.vn/]**
+1. Mở trình duyệt và vào trang chủ Apipay: **https://apipay.vn**
 
 ---
 
