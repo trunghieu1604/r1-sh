@@ -74,7 +74,3 @@ Làm theo hướng dẫn như ảnh bên dưới:
 | 🔴 Không đăng nhập được | Kiểm tra lại thông tin đăng ký hoặc liên hệ hỗ trợ Apipay |
 
 ---
-
-## 📧 Liên hệ
-
-Nếu có câu hỏi hoặc cần hỗ trợ, vui lòng tạo issue trong repository này.
